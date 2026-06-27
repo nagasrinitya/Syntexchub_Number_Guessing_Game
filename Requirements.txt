@@ -1,0 +1,10 @@
+Python 3.x
+
+Built-in Module:
+random
+
+Code Editor:
+Visual Studio Code
+
+Platform:
+Windows / Linux / macOS
